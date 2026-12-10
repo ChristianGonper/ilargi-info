@@ -120,8 +120,8 @@
 }
 
 .hero-telemetry {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4) var(--space-6);
   padding-top: var(--space-4);
   border-top: 1px solid var(--border-subtle);
@@ -293,6 +293,8 @@
     max-height: calc(100vh - var(--header-height) - var(--space-7));
     overflow-y: auto;
     padding-right: var(--space-3);
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-medium) transparent;
   }
 
   .mobile-toc {

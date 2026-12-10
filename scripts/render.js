@@ -132,6 +132,7 @@ function buildHero(copy, galleryItems, onOpenLightbox) {
 
 function buildSidebarAndMobileToc(copy) {
   const sidebar = document.getElementById("sidebar-outline");
+  sidebar.setAttribute("aria-label", copy.ui.outlineTitle);
   sidebar.innerHTML = "";
   sidebar.append(el("h2", "outline-title", copy.ui.outlineTitle));
   sidebar.append(buildOutlineList(copy.outline));
