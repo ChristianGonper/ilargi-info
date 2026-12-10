@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ILARGI — Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility</title>
+    <meta
+      name="description"
+      content="Public showcase of ILARGI, a NASA Space Apps Challenge 2026 project combining SPICE ephemerides and LOLA lunar topography for mission analysis and interactive space education."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="ILARGI — Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility"
+    />
+    <meta
+      property="og:description"
+      content="Explore lunar illumination, Earth visibility, LOLA terrain horizons, geochemistry, and interactive space education — NASA Space Apps Challenge 2026."
+    />
+    <meta property="og:image" content="assets/images/app-home.png" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/layout.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="ILARGI home">
+          <img class="brand-mark" src="assets/images/favicon.svg" alt="" width="28" height="28" />
+          <span>ILARGI</span>
+          <span class="brand-meta" id="brand-meta">NASA Space Apps Challenge 2026</span>
+        </a>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="true">
+              EN
+            </button>
+            <button type="button" class="lang-btn" id="lang-es" data-lang="es" aria-pressed="false">
+              ES
+            </button>
+          </div>
+          <a
+            id="header-app-cta"
+            class="btn btn-primary"
+            href="https://ilargi.pages.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Launch Live App
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div id="top"></div>
+
+    <section class="hero" id="hero-section" aria-labelledby="hero-title"></section>
+
+    <div class="page-body">
+      <div class="container">
+        <details class="mobile-toc" id="mobile-toc">
+          <summary id="mobile-toc-summary">Jump to section</summary>
+          <div class="mobile-toc-body" id="mobile-toc-body"></div>
+        </details>
+
+        <div class="content-layout">
+          <aside class="sidebar-outline" id="sidebar-outline" aria-label="Project outline"></aside>
+
+          <main class="main-article" id="main-content" tabindex="-1"></main>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer" id="site-footer"></footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      hidden
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-toolbar">
+          <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+          <div class="lightbox-controls">
+            <button type="button" class="btn btn-ghost" id="lightbox-prev">Previous</button>
+            <button type="button" class="btn btn-ghost" id="lightbox-next">Next</button>
+            <button type="button" class="btn btn-secondary" id="lightbox-close">Close</button>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>
