@@ -18,8 +18,6 @@ export const es = {
     prevImage: "Anterior",
     nextImage: "Siguiente",
     openOnYoutube: "Ver en YouTube ↗",
-    publicArchiveNote:
-      "Versión pública de nuestra ficha del NASA Space Apps Challenge 2026 para que cualquier persona pueda conocer ILARGI sin iniciar sesión en Space Apps.",
   },
   hero: {
     eyebrow: "NASA Space Apps Challenge 2026 · Lunar Landing Site Navigator",
@@ -295,11 +293,11 @@ export const es = {
   footer: {
     aboutHeading: "Acerca de ILARGI",
     aboutText:
-      "Creado para el NASA Space Apps Challenge 2026 (Lunar Landing Site Navigator). Esta web estática ofrece acceso público permanente a la documentación, capturas y referencias científicas del proyecto.",
+      "Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility: efemérides NAIF SPICE y topografía LRO LOLA al servicio del análisis de misiones lunares y la divulgación educativa.",
     linksHeading: "Enlaces del proyecto",
-    eventHeading: "Contexto",
+    eventHeading: "Reto",
     eventText:
-      "Mantenida en un repositorio independiente del código principal en evaluación para que visitantes, docentes y evaluadores puedan explorar la ficha libremente.",
+      "Desarrollado para el NASA Space Apps Challenge 2026 (Lunar Landing Site Navigator) y seleccionado como Global Nominee en Bilbao.",
     copyright: "Equipo ILARGI · NASA Space Apps Challenge 2026",
   },
 };

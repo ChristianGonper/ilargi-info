@@ -172,11 +172,6 @@ function buildMainArticle(copy, galleryItems, onOpenLightbox) {
   const main = document.getElementById("main-content");
   main.innerHTML = "";
 
-  // Public archive notice
-  const notice = el("div", "callout-box");
-  notice.append(el("p", "", copy.ui.publicArchiveNote));
-  main.append(notice);
-
   // 1. Summary
   const summarySection = el("section", "content-section");
   summarySection.id = "summary";

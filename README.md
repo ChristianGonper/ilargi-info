@@ -1,14 +1,10 @@
-# ILARGI — Project Overview & Public Showcase
+# ILARGI — Project Overview
 
-Public static showcase website for **ILARGI** (*Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility*), selected as a **Global Nominee (Bilbao)** in the **NASA Space Apps Challenge 2026** (*Lunar Landing Site Navigator*).
+Static overview website for **ILARGI** (*Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility*), selected as a **Global Nominee (Bilbao)** in the **NASA Space Apps Challenge 2026** (*Lunar Landing Site Navigator*).
 
-**[Open the showcase (English)](https://christiangonper.github.io/ilargi-info/)** · **[Abrir en español](https://christiangonper.github.io/ilargi-info/?lang=es)** · **[Try the live app](https://ilargi.pages.dev/)** · **[Watch demo video](https://youtu.be/WsDkvYXPDQI)** · **[Application source code](https://github.com/ChristianGonper/ilargi)**
+**[Open the website (English)](https://christiangonper.github.io/ilargi-info/)** · **[Abrir en español](https://christiangonper.github.io/ilargi-info/?lang=es)** · **[Try the live app](https://ilargi.pages.dev/)** · **[Watch demo video](https://youtu.be/WsDkvYXPDQI)** · **[Application source code](https://github.com/ChristianGonper/ilargi)**
 
 ![ILARGI web application home screen](assets/images/app-home.png)
-
-## Why this repository exists
-
-The official NASA Space Apps Challenge submission page is restricted to signed-in participants, making it inaccessible to the general public. This standalone static site mirrors and presents the complete project documentation publicly—without mixing static showcase content into the main application repository ([`ChristianGonper/ilargi`](https://github.com/ChristianGonper/ilargi)).
 
 ## What the site includes
 
