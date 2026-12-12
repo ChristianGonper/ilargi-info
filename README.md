@@ -1,30 +1,54 @@
-# ILARGI — Public Project Showcase
+# ILARGI — Project Overview & Public Showcase
 
-Public static showcase website for **ILARGI** (*Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility*), created for the **NASA Space Apps Challenge 2026** (*Lunar Landing Site Navigator*).
+Public static showcase website for **ILARGI** (*Interactive Lunar Analyzer for Radiance, Geometry, and Intervisibility*), selected as a **Global Nominee (Bilbao)** in the **NASA Space Apps Challenge 2026** (*Lunar Landing Site Navigator*).
 
-This repository is intentionally maintained separately from the main application source repository ([`ChristianGonper/ilargi`](https://github.com/ChristianGonper/ilargi)) so that the complete project overview, demonstration video, architecture, validation results, and NASA data references remain publicly accessible without modifying the codebase under evaluation.
+**[Open the showcase (English)](https://christiangonper.github.io/ilargi-info/)** · **[Abrir en español](https://christiangonper.github.io/ilargi-info/?lang=es)** · **[Try the live app](https://ilargi.pages.dev/)** · **[Watch demo video](https://youtu.be/WsDkvYXPDQI)** · **[Application source code](https://github.com/ChristianGonper/ilargi)**
 
-## Live Links
+![ILARGI web application home screen](assets/images/app-home.png)
 
-- **Project Showcase:** `https://christiangonper.github.io/ilargi-info/`
-- **Interactive Web App:** [https://ilargi.pages.dev/](https://ilargi.pages.dev/)
-- **Video Demonstration:** [https://youtu.be/WsDkvYXPDQI](https://youtu.be/WsDkvYXPDQI)
-- **Main Source Code:** [https://github.com/ChristianGonper/ilargi](https://github.com/ChristianGonper/ilargi)
+## Why this repository exists
 
-## Structure
+The official NASA Space Apps Challenge submission page is restricted to signed-in participants, making it inaccessible to the general public. This standalone static site mirrors and presents the complete project documentation publicly—without mixing static showcase content into the main application repository ([`ChristianGonper/ilargi`](https://github.com/ChristianGonper/ilargi)).
 
-- `index.html`: Semantic HTML5 entry point and metadata.
-- `styles/`: Modular Vanilla CSS (`tokens.css`, `base.css`, `layout.css`, `components.css`).
-- `scripts/`: Native ES modules for rendering (`render.js`), sticky outline scroll-spy (`navigation.js`), image lightbox (`lightbox.js`), and bilingual content (`i18n/en.js`, `i18n/es.js`).
-- `assets/images/`: Screenshots, mascot artwork, and scientific/system diagrams.
-- `.github/workflows/pages.yml`: Automated GitHub Pages deployment.
+## What the site includes
 
-## Local Preview
+- **Bilingual experience (`EN` / `ES`):** Defaults to English with instant switching to Spanish (`?lang=es`) and persisted language preference.
+- **Complete project overview:** Summary, dual-mode breakdown (*Mission Analysis* and *Explore with ILARGI*), embedded YouTube demonstration, and the *Lunar Landing Site Navigator* challenge brief.
+- **Technical deep dive (sections 00–08):** Physics backbone (NAIF SPICE + LRO LOLA DEMs in the local ENU frame), system architecture, technology stack, AI-assisted engineering workflow, JPL Horizons validation benchmarks, and future roadmap.
+- **Interactive media viewer:** Full-resolution screenshots and technical diagrams with an accessible zoom lightbox and keyboard navigation.
+- **Full data provenance:** Direct links to all 11 NASA datasets and 7 partner/literature references used in ILARGI.
 
-Because the site uses native ES modules (`type="module"`), serve it over any local HTTP server:
+## Repository structure
+
+```text
+.
+├── index.html                  # Semantic HTML5 shell, SEO/OpenGraph metadata, lightbox dialog
+├── styles/
+│   ├── tokens.css              # Palette, typography, spacing, and motion tokens
+│   ├── base.css                # Reset, dark color-scheme, typography, accessibility helpers
+│   ├── layout.css              # Sticky header, hero, reading grid, sticky outline, footer
+│   └── components.css          # Buttons, language toggle, video embed, figures, metrics, lightbox
+├── scripts/
+│   ├── main.js                 # Bootstrap, language state, URL synchronization
+│   ├── render.js               # Modular DOM renderer
+│   ├── navigation.js           # IntersectionObserver scroll-spy and mobile outline
+│   ├── lightbox.js             # Accessible image viewer (Esc, arrow keys, backdrop close)
+│   ├── data/links.js           # Shared external links, NASA/partner references, asset paths
+│   └── i18n/                   # Complete English (en.js) and Spanish (es.js) dictionaries
+├── assets/images/              # Application screenshots, mascot artwork, and technical diagrams
+└── .github/workflows/pages.yml # Automated GitHub Pages deployment on push to main
+```
+
+## Local preview
+
+The site uses pure HTML, Vanilla CSS, and native ES modules with no build step. Serve it with any local HTTP server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser.
+Then open `http://localhost:8000` (or `http://localhost:8000/?lang=es`).
+
+## Deployment
+
+Every push to `main` automatically deploys the static site to GitHub Pages via [`.github/workflows/pages.yml`](.github/workflows/pages.yml) at [https://christiangonper.github.io/ilargi-info/](https://christiangonper.github.io/ilargi-info/).
